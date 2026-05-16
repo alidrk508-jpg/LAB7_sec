@@ -22,7 +22,7 @@ Les commandes suivantes permettent de passer en mode root et de remonter la part
 ## Étape 3 : Analyse Statique avec MobSF
 Avant de passer à l'analyse dynamique, l'application `DivaApplication.apk` est soumise à MobSF. Le tableau de bord affiche les informations générales du fichier (MD5, SHA1, SHA256), le score de sécurité, ainsi que les composants exportés (Activités, Services, Fournisseurs de contenu) qui représentent une surface d'attaque potentielle.
 
-![Analyse Statique MobSF](1.jpg)
+![Analyse Statique MobSF](1.png)
 
 ## Étape 4 : Analyse Dynamique
 Une fois l'analyse statique terminée, on lance l'analyse dynamique. MobSF se connecte à l'émulateur configuré précédemment.
@@ -31,7 +31,7 @@ L'interface de l'analyseur dynamique permet de :
 - Capturer et intercepter le trafic HTTP(S).
 - Utiliser et éditer des scripts **Frida** pour contourner les protections (SSL Pinning Bypass, Root Detection Bypass, etc.) ou pour monitorer les API en temps réel.
 
-![Analyse Dynamique MobSF](2.jpg)
+![Analyse Dynamique MobSF](2.png)
 
 ---
 *Fin du README.*
